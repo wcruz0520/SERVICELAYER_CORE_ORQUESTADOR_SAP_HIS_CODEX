@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Drivin\CreateOrderDrivin.cs" />
+    <Compile Remove="Drivin\DrivinApiResponse.cs" />
+    <Compile Remove="Drivin\ResponseWebHookEntity.cs" />
+    <Compile Remove="SAP\SapDrivinTable.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Drivin\" />
+    <Folder Include="SAP\" />
+  </ItemGroup>
+
+</Project>

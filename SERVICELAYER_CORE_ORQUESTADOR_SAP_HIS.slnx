@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Domain/Domain.csproj" />
+  <Project Path="Application/Application.csproj" />
+  <Project Path="Infrastructure/Infrastructure.csproj" />
+  <Project Path="SERVICELAYER_CORE_ORQUESTADOR_SAP_HIS/SERVICELAYER_CORE_ORQUESTADOR_SAP_HIS.csproj" />
+  <Project Path="Shared/Shared.csproj" />
+</Solution>

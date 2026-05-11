@@ -1,0 +1,6 @@
+@SSERVICELAYER_CORE_ORQUESTADOR_SAP_HIS_HostAddress = http://localhost:5223
+
+GET {{SERVICELAYER_CORE_ORQUESTADOR_SAP_HIS_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
